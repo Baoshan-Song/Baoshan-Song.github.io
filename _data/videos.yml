@@ -1,4 +1,12 @@
-# Published videos verified on YouTube, 2026-11-16.
+# Published videos, newest first within each category. Last synced 2026-11-23.
+- id: XSyFG-k3YOQ
+  category: tutorials
+  title: "Factor Graph Optimization in 5 Minutes: How Robots Connect the Dots"
+  duration: "4:20"
+  context: "5 Minutes in Robotics & Navigation · Episode 05"
+  description: "From MAP to factor graphs and weighted least squares, with circular UWB localization experiments on iterations, window size, and robust losses."
+  code: "https://github.com/Baoshan-Song/KFV-FGO-Comparison"
+  colab: "https://colab.research.google.com/github/Baoshan-Song/KFV-FGO-Comparison/blob/main/KFV-FGO-Colab.ipynb?hl=en&pli=1#scrollTo=comparison-2"
 - id: g1VPQWO5Qo4
   category: tutorials
   title: "Extended Kalman Filter in 5 Minutes: How We Track a Ball with Noisy Radar"

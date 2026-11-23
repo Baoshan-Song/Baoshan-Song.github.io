@@ -6,6 +6,8 @@ import re
 import sys
 
 SITE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path('_site')
+VIDEO_IDS = re.findall(r'^- id: [\"\']?([A-Za-z0-9_-]{11})[\"\']?\s*$', Path('_data/videos.yml').read_text(), re.MULTILINE)
+assert VIDEO_IDS and len(VIDEO_IDS) == len(set(VIDEO_IDS)), 'Missing or duplicate source video IDs'
 
 
 class Page(HTMLParser):
@@ -53,7 +55,8 @@ for route in ('videos', 'open-source', 'publications'):
         if url.fragment and url.path.startswith('/videos'):
             assert unquote(url.fragment) in Page(target).ids, f'Broken video deep link: {link}'
     if route == 'videos':
-        assert len(page.video_ids) == len(set(page.video_ids)) == 7
+        assert len(page.video_ids) == len(set(page.video_ids)) == len(VIDEO_IDS)
+        assert set(page.video_ids) == set(VIDEO_IDS), 'Rendered videos differ from source data'
         assert all(re.fullmatch(r'[A-Za-z0-9_-]{11}', video) for video in page.video_ids)
         assert {'tutorials', 'talks', 'demos'} <= set(page.ids)
     if route == 'open-source':
@@ -63,4 +66,4 @@ for route in ('videos', 'open-source', 'publications'):
         assert {'manuscripts', 'conferences', 'preprints'} <= set(page.ids)
         assert 'Initialization-Free LEO Doppler Positioning' in file.read_text()
         assert 'Towards Certifiable State Estimation under Observability Degeneracy' in file.read_text()
-print('Verified research pages, 7 videos, 4 projects, all publications, and internal links.')
+print(f'Verified research pages, {len(VIDEO_IDS)} videos, 4 projects, all publications, and internal links.')

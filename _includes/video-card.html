@@ -12,6 +12,7 @@
     <div class="resource-links">
       <a href="https://www.youtube.com/watch?v={{ video.id }}">Watch on YouTube ↗</a>
       {% if video.code %}<a href="{{ video.code }}">Code</a>{% endif %}
+      {% if video.colab %}<a href="{{ video.colab }}">Try in Colab</a>{% endif %}
       {% if video.paper %}<a href="{{ video.paper }}">Paper</a>{% endif %}
     </div>
   </div>

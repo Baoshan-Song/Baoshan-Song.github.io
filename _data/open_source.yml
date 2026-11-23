@@ -12,6 +12,8 @@
       url: "https://doi.org/10.1038/s44459-026-00069-4"
     - label: "Video tutorial"
       url: "/videos/#video-_W2NP7gwf7s"
+    - label: "FGO in 5 Minutes"
+      url: "/videos/#video-XSyFG-k3YOQ"
 - name: "Certifiable Doppler Alignment"
   type: "Research code · MATLAB"
   description: "Align GNSS and local robot frames using Doppler measurements, Lagrangian duality, and semidefinite relaxation. Includes a simulation example and duality-gap evaluation for checking optimality."

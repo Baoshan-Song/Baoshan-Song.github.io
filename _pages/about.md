@@ -34,7 +34,14 @@ My research interests focus on three interconnected areas:
 
 ## Videos & Tutorials
 
-Explore my **[5-Minute Tutorials](/videos/#tutorials)** on the Extended Kalman Filter, signed distance fields, and 3D Gaussian Splatting, alongside **[research talks](/videos/#talks)** and **[project demonstrations](/videos/#demos)**.
+Explore my **[5-Minute Tutorials](/videos/#tutorials)** on state estimation, mapping, and robot navigation, alongside **[research talks](/videos/#talks)** and **[project demonstrations](/videos/#demos)**.
+
+{% assign latest_tutorial = site.data.videos | where: "category", "tutorials" | first %}
+{% if latest_tutorial %}
+**Latest episode:** [{{ latest_tutorial.title }}](https://www.youtube.com/watch?v={{ latest_tutorial.id }})
+
+{{ latest_tutorial.description }}{% if latest_tutorial.colab %} [Try the examples in Colab]({{ latest_tutorial.colab }}).{% endif %}
+{% endif %}
 
 **Recent talk:** [Towards Certifiable Metric State Estimation for Autonomous Robots](https://www.youtube.com/watch?v=fVrW5whgSvk) — IEEE CSS TCSP Rising Star Symposium, October 2026.
 
