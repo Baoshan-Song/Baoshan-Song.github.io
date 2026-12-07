@@ -1,4 +1,11 @@
-# Published videos, newest first within each category. Last synced 2026-11-23.
+# Published videos, newest first within each category. Last synced 2026-12-07.
+- id: 2ire3v4ykog
+  category: tutorials
+  title: "IMU Preintegration in 5 Minutes: From Sensor Readings to Factor Graphs"
+  duration: "4:19"
+  context: "5 Minutes in Robotics & Navigation · Episode 06"
+  description: "Follow a real EuRoC drone flight to see how gyroscope and accelerometer readings become a motion factor, and how a bias Jacobian updates the preintegrated motion without replaying every sample."
+  paper: "https://arxiv.org/abs/1512.02363"
 - id: XSyFG-k3YOQ
   category: tutorials
   title: "Factor Graph Optimization in 5 Minutes: How Robots Connect the Dots"
