@@ -111,8 +111,8 @@ Explore my **[5-Minute Tutorials](/videos/#tutorials)** on state estimation, map
 
 - **Professional Memberships:** 
   - Member, IEEE RAS Technical Committee on Optimization for Robotics
-- **Journal Reviewer:** NAVIGATION, TITS, TAES, TVT, TIE
-- **Conference Reviewer:** ITSC, IV, NAVICON
+- **Journal Reviewer:** RA-L, NAVIGATION, TITS, TAES, TVT, TIE
+- **Conference Reviewer:** RSS, ITSC, IV, NAVICON
 
 ---
 

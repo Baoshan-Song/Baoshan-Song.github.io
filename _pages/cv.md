@@ -86,7 +86,8 @@ Teaching
   
 Service and leadership
 ======
-* Reviewer for: NAVIGATION, TAES, TVT, TIE, ITSC, IV
+* Journal Reviewer: RA-L, NAVIGATION, TITS, TAES, TVT, TIE
+* Conference Reviewer: RSS, ITSC, IV, NAVICON
 * Supervision
   * B.Sc.: Yuxuan Tan (Wuhan University, 2021) - PPP/INS/Vision tightly coupled integration navigation in complex environments
   * M.Sc.: Minghe Han (PolyU, 2026) - Certifiably optimal semantic LiDAR mapping
