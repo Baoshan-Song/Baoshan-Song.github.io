@@ -11,6 +11,7 @@ citation: "Baoshan Song, Matthew Giamou, Penggao Yan, Chunxi Xia, Li-Ta Hsu (202
 authors: "Baoshan Song, Matthew Giamou, Penggao Yan, Chunxi Xia, Li-Ta Hsu"
 arxivurl: "https://arxiv.org/abs/2512.20931"
 codeurl: "https://github.com/Baoshan-Song/Certifiable-Doppler-alignment"
+videourl: "https://www.youtube.com/watch?v=mDQLUq6VvzA"
 ---
 
 This paper develops a certifiable approach to solving the GNSS to local frame alignment problem using convex optimization theory.

@@ -29,6 +29,14 @@
   title: "3D Gaussian Splatting in 5 Minutes: How Gaussian Snowballs Recreate Reality"
   duration: "5:00"
   description: "A visual introduction to reconstructing and rendering scenes with 3D Gaussian splats."
+- id: mDQLUq6VvzA
+  category: talks
+  title: "IROS2026 presentation"
+  duration: "7:55"
+  context: "IEEE/RSJ IROS 2026 · IEEE RA-L presentation"
+  description: "Presentation of Certifiable Alignment of GNSS and Local Frames via Lagrangian Duality, a method for aligning local and GNSS reference frames using Doppler measurements."
+  code: "https://github.com/Baoshan-Song/Certifiable-Doppler-alignment"
+  paper: "https://doi.org/10.1109/LRA.2026.3693943"
 - id: fVrW5whgSvk
   category: talks
   title: "Towards Certifiable Metric State Estimation for Autonomous Robots"

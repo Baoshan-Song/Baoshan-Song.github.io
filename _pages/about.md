@@ -43,7 +43,10 @@ Explore my **[5-Minute Tutorials](/videos/#tutorials)** on state estimation, map
 {{ latest_tutorial.description }}{% if latest_tutorial.colab %} [Try the examples in Colab]({{ latest_tutorial.colab }}).{% endif %}
 {% endif %}
 
-**Recent talk:** [Towards Certifiable Metric State Estimation for Autonomous Robots](https://www.youtube.com/watch?v=fVrW5whgSvk) — IEEE CSS TCSP Rising Star Symposium, October 2026.
+{% assign recent_talk = site.data.videos | where: "category", "talks" | first %}
+{% if recent_talk %}
+**Recent talk:** [{{ recent_talk.title }}](https://www.youtube.com/watch?v={{ recent_talk.id }}){% if recent_talk.context %} · {{ recent_talk.context }}{% endif %}{% if recent_talk.paper %} · [Paper]({{ recent_talk.paper }}){% endif %}
+{% endif %}
 
 ---
 
@@ -63,6 +66,7 @@ Explore my **[5-Minute Tutorials](/videos/#tutorials)** on state estimation, map
 
 | Date | News |
 |:-----|:-----|
+| **Dec 7, 2026** | The *IROS 2026* presentation of our *IEEE RA-L* paper, “Certifiable Alignment of GNSS and Local Frames via Lagrangian Duality,” is now available. [[Video](https://www.youtube.com/watch?v=mDQLUq6VvzA)] [[Paper](https://doi.org/10.1109/LRA.2026.3693943)] |
 | **Oct 2026** | Invited talk at *IEEE CSS TCSP Rising Star Symposium* on certifiable state estimation [[Video](https://www.youtube.com/watch?v=fVrW5whgSvk)] |
 | **Jun 17, 2026** | Paper accepted at *IEEE T-ITS*: "Online IMU-odometer Calibration using GNSS Measurements for Autonomous Ground Vehicle Localization" [[paper](https://doi.org/10.1109/TITS.2026.3706684)]|
 | **Jun 5, 2026** | Spotlight talk at *ICRA Robot Meets Ranging Workshop* [@Vienna, Austria] on "A Decentralized LiDAR-SLAM System with Certifiably Optimal Pose Graph Optimization" [[slide](../files/2026-song-icra-workshop-lidar-slam-slides.pdf)] |
