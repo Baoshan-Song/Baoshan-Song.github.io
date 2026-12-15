@@ -65,5 +65,5 @@ for route in ('videos', 'open-source', 'publications'):
         assert page.classes.count('publication-card') == len(list(Path('_publications').glob('*.md')))
         assert {'manuscripts', 'conferences', 'preprints'} <= set(page.ids)
         assert 'Initialization-Free LEO Doppler Positioning' in file.read_text()
-        assert 'Towards Certifiable State Estimation under Observability Degeneracy' in file.read_text()
+        assert 'Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion' in file.read_text()
 print(f'Verified research pages, {len(VIDEO_IDS)} videos, 4 projects, all publications, and internal links.')
