@@ -3,20 +3,20 @@
   category: tutorials
   title: "IMU Mechanization in 5 Minutes: How to Get More Out of an Expensive IMU"
   duration: "4:22"
-  context: "5 Minutes in Robotics & Navigation · Episode 07"
+  context: "5 Minutes in Robotics & Navigation · Episode 06"
   description: "A EuRoC-based simulation shows how Earth rotation and Coriolis, coning, sculling, and varying gravity affect inertial integration, with a look at IMU mechanization in EKF prediction."
 - id: 2ire3v4ykog
   category: tutorials
   title: "IMU Preintegration in 5 Minutes: From Sensor Readings to Factor Graphs"
   duration: "4:19"
-  context: "5 Minutes in Robotics & Navigation · Episode 06"
+  context: "5 Minutes in Robotics & Navigation · Episode 05"
   description: "Follow a real EuRoC drone flight to see how gyroscope and accelerometer readings become a motion factor, and how a bias Jacobian updates the preintegrated motion without replaying every sample."
   paper: "https://arxiv.org/abs/1512.02363"
 - id: XSyFG-k3YOQ
   category: tutorials
   title: "Factor Graph Optimization in 5 Minutes: How Robots Connect the Dots"
   duration: "4:20"
-  context: "5 Minutes in Robotics & Navigation · Episode 05"
+  context: "5 Minutes in Robotics & Navigation · Episode 04"
   description: "From MAP to factor graphs and weighted least squares, with circular UWB localization experiments on iterations, window size, and robust losses."
   code: "https://github.com/Baoshan-Song/KFV-FGO-Comparison"
   colab: "https://colab.research.google.com/github/Baoshan-Song/KFV-FGO-Comparison/blob/main/KFV-FGO-Colab.ipynb?hl=en&pli=1#scrollTo=comparison-2"
@@ -24,16 +24,19 @@
   category: tutorials
   title: "Extended Kalman Filter in 5 Minutes: How We Track a Ball with Noisy Radar"
   duration: "4:51"
+  context: "5 Minutes in Robotics & Navigation · Episode 03"
   description: "An intuitive introduction to the extended Kalman filter through tracking a ball with noisy radar measurements."
 - id: 9S0o3tLoKyo
   category: tutorials
   title: "Signed Distance Fields in 5 Minutes: How Continuous Distance Fields Carve Safe Path"
   duration: "4:59"
+  context: "5 Minutes in Robotics & Navigation · Episode 02"
   description: "Explore signed distance fields and how distance to surfaces helps robots plan safe paths."
 - id: "-sIFiqfqKu4"
   category: tutorials
   title: "3D Gaussian Splatting in 5 Minutes: How Gaussian Snowballs Recreate Reality"
   duration: "5:00"
+  context: "5 Minutes in Robotics & Navigation · Episode 01"
   description: "A visual introduction to reconstructing and rendering scenes with 3D Gaussian splats."
 - id: mDQLUq6VvzA
   category: talks

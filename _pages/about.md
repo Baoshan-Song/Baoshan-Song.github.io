@@ -36,9 +36,10 @@ My research interests focus on three interconnected areas:
 
 Explore my **[5-Minute Tutorials](/videos/#tutorials)** on state estimation, mapping, and robot navigation, alongside **[research talks](/videos/#talks)** and **[project demonstrations](/videos/#demos)**.
 
-{% assign latest_tutorial = site.data.videos | where: "category", "tutorials" | first %}
+{% assign tutorials = site.data.videos | where: "category", "tutorials" %}
+{% assign latest_tutorial = tutorials | first %}
 {% if latest_tutorial %}
-**Latest episode:** [{{ latest_tutorial.title }}](https://www.youtube.com/watch?v={{ latest_tutorial.id }})
+**Latest episode ({{ tutorials.size }}):** [{{ latest_tutorial.title }}](https://www.youtube.com/watch?v={{ latest_tutorial.id }})
 
 {{ latest_tutorial.description }}{% if latest_tutorial.colab %} [Try the examples in Colab]({{ latest_tutorial.colab }}).{% endif %}
 {% endif %}
