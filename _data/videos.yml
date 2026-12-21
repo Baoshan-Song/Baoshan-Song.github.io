@@ -1,4 +1,10 @@
-# Published videos, newest first within each category. Last synced 2026-12-07.
+# Published videos, newest first within each category. Last synced 2026-12-21.
+- id: asPZNqzbZ_g
+  category: tutorials
+  title: "IMU Mechanization in 5 Minutes: How to Get More Out of an Expensive IMU"
+  duration: "4:22"
+  context: "5 Minutes in Robotics & Navigation · Episode 07"
+  description: "A EuRoC-based simulation shows how Earth rotation and Coriolis, coning, sculling, and varying gravity affect inertial integration, with a look at IMU mechanization in EKF prediction."
 - id: 2ire3v4ykog
   category: tutorials
   title: "IMU Preintegration in 5 Minutes: From Sensor Readings to Factor Graphs"
