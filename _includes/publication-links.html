@@ -1,9 +1,11 @@
 {% assign paper = include.paper %}
 <div class="resource-links">
-  {% if paper.paperurl and paper.paperurl != '' %}<a href="{{ paper.paperurl }}">{% if paper.category == 'preprints' %}Preprint{% else %}Paper{% endif %}</a>{% endif %}
-  {% if paper.arxivurl and paper.arxivurl != '' %}<a href="{{ paper.arxivurl }}">arXiv</a>{% endif %}
-  {% if paper.codeurl and paper.codeurl != '' %}<a href="{{ paper.codeurl }}">Code</a>{% endif %}
-  {% if paper.dataseturl and paper.dataseturl != '' %}<a href="{{ paper.dataseturl }}">Dataset</a>{% endif %}
-  {% if paper.videourl and paper.videourl != '' %}<a href="{{ paper.videourl }}">Video</a>{% endif %}
-  {% if paper.slidesurl and paper.slidesurl != '' %}<a href="{{ paper.slidesurl | relative_url }}">Slides</a>{% endif %}
+  {% if paper.paperurl and paper.paperurl != '' %}<a href="{{ paper.paperurl | escape }}">[{% if paper.paperurl contains 'arxiv.org' %}arXiv{% else %}Paper{% endif %}]</a>{% endif %}
+  {% if paper.arxivurl and paper.arxivurl != '' %}<a href="{{ paper.arxivurl | escape }}">[arXiv]</a>{% endif %}
+  {% if paper.researchsquareurl %}<a href="{{ paper.researchsquareurl | escape }}">[Research Square]</a>{% endif %}
+  {% if paper.codeurl and paper.codeurl != '' %}<a href="{{ paper.codeurl | escape }}">[Code]</a>{% endif %}
+  {% if paper.colaburl %}<a href="{{ paper.colaburl | escape }}">[Colab]</a>{% endif %}
+  {% if paper.dataseturl and paper.dataseturl != '' %}<a href="{{ paper.dataseturl | escape }}">[Dataset]</a>{% endif %}
+  {% if paper.videourl and paper.videourl != '' %}<a href="{{ paper.videourl | escape }}">[Video]</a>{% endif %}
+  {% if paper.slidesurl and paper.slidesurl != '' %}<a href="{{ paper.slidesurl | relative_url }}">[Slides]</a>{% endif %}
 </div>

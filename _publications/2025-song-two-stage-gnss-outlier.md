@@ -2,6 +2,7 @@
 title: "Two stage GNSS outlier detection for factor graph optimization based GNSS-RTK/INS/odometer fusion"
 collection: publications
 category: preprints
+under_review: true
 permalink: /publication/2025-song-two-stage-gnss-outlier
 excerpt: 'This paper proposes a two-stage GNSS outlier detection method for improving factor graph optimization based sensor fusion.'
 date: 2025-10-01

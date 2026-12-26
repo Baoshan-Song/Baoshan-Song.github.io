@@ -1,0 +1,13 @@
+---
+layout: academic
+---
+<a href="/publications/">&larr; Publications</a>
+<article class="paper">
+  <h1>{{ page.title | escape }}</h1>
+  <p>{{ page.authors | escape }}</p>
+  <p><i>{{ page.venue | escape }}</i> &middot; {{ page.date | date: "%Y" }}{% if page.under_review %} &middot; Under review{% endif %}</p>
+  {% include publication-links.html paper=page %}
+  {{ content }}
+  {% if page.version_note %}<p>{{ page.version_note }}</p>{% endif %}
+  {% if page.citation %}<h2>Suggested citation</h2><p>{{ page.citation | escape }}</p>{% endif %}
+</article>

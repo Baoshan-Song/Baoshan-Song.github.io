@@ -1,6 +1,7 @@
 ---
 title: "Degeneration of sliding-window factor graph optimization into iterated extended Kalman filtering"
 collection: publications
+colaburl: "https://colab.research.google.com/github/Baoshan-Song/KFV-FGO-Comparison/blob/main/KFV-FGO-Colab.ipynb"
 category: manuscripts
 permalink: /publication/2026-song-degeneration-fgo
 excerpt: 'This paper explores the theoretical relationship between Factor Graph Optimization and Extended Kalman Filtering.'

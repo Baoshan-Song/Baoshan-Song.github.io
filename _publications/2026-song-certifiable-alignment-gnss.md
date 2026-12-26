@@ -1,6 +1,7 @@
 ---
 title: "Certifiable Alignment of GNSS and Local Frames via Lagrangian Duality"
 collection: publications
+presented: "presented at IROS 2026"
 category: manuscripts
 permalink: /publication/2026-song-certifiable-alignment-gnss
 excerpt: "This paper presents a certifiable optimization approach for aligning GNSS and local reference frames using Lagrangian duality."

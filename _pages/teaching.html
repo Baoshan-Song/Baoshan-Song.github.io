@@ -1,12 +1,48 @@
 ---
-layout: archive
-title: "Teaching"
+layout: academic
+title: Teaching
 permalink: /teaching/
-author_profile: false
+redirect_from:
+  - /teaching.html
 ---
 
-{% include base_path %}
+<h1>Teaching</h1>
+<p>I teach to help students grow and to share in their success. My teaching moves through three steps: <b>inspire</b> students with why a subject matters, help them <b>understand</b> how its ideas connect, and let them <b>build</b> working systems themselves. Read my <a href="/files/Teaching_Statement.pdf">teaching statement</a>.</p>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<h2>Teaching assistant, The Hong Kong Polytechnic University</h2>
+<div class="proj" style="grid-template-columns:minmax(0,1fr)"><div>
+<h3>AAE5303 Robust Control Technology in Low-Altitude Aerial Vehicle <span style="font-weight:400;color:#777">&middot; postgraduate &middot; 2025&ndash;2026</span></h3>
+<ul>
+<li><b>ORB-SLAM3 tutorial.</b> Walked MSc students through tracking, local mapping and loop closing, and guided them to build, run and evaluate visual SLAM on public and self-collected data.</li>
+<li><b>3D Gaussian Splatting.</b> Taught the Gaussian scene representation, differentiable rendering, and how SLAM poses initialize reconstruction.</li>
+<li><b>Practice design.</b> Designed hands-on practice linking SLAM, 3D reconstruction and low-altitude aerial-vehicle applications.</li>
+<li><b>AI-assisted coding and GitHub.</b> Helped bring AI coding assistants and GitHub into the course: students learned to describe tasks to an AI assistant, test and debug its code, and manage their projects in repositories. Many started with no experience of AI and finished as confident AI-assisted developers.</li>
+</ul>
+<h3 style="margin-top:20px">AAE3004 Dynamic Systems and Control <span style="font-weight:400;color:#777">&middot; undergraduate &middot; 2023&ndash;2024</span></h3>
+<ul>
+<li><b>Deep-space navigation.</b> Prepared introductory material connecting dynamics and control to real aerospace missions.</li>
+<li><b>PID laboratory.</b> Led the ROS-based PID control lab: implementing controllers, tuning gains and interpreting system responses.</li>
+<li><b>Student support.</b> Graded assignments and held consultation hours.</li>
+</ul>
+<h3 style="margin-top:20px">ENG3004 Society and the Engineer <span style="font-weight:400;color:#777">&middot; undergraduate</span></h3>
+<ul>
+<li><b>Engineering ethics.</b> Introduced engineering ethics and professional responsibility, and discussed why ethics matters through cases where technical decisions affect public safety, society and the environment.</li>
+<li><b>Student support.</b> Answered questions on course content and assignments, graded assignments and invigilated examinations.</li>
+</ul>
+</div></div>
+
+<h2>Open teaching</h2>
+<p><a href="/videos/">5 Minutes in Robotics and Navigation</a>, a YouTube tutorial series ({% assign lessons = site.data.videos | where: "category", "tutorials" %}{{ lessons.size }} episodes so far: 3DGS, SDF, EKF, FGO, IMU preintegration and IMU mechanization), and the <a href="/open-source/">KFV&ndash;FGO Comparison Toolbox</a>, which lets students compare filters and factor graphs in a web browser.</p>
+
+<h2>Mentoring</h2>
+<ul class="list">
+<li><b>Z. Zhan</b> (PhD student, PolyU, 2025&ndash;present): certifiably optimal GNSS/INS coupled smoothing; first author of our NAVICON 2026 paper.</li>
+<li><b>M. Han</b> (MSc thesis, PolyU, 2026): certifiably optimal semantic LiDAR mapping.</li>
+<li><b>Y. Tan</b> (BSc thesis, Wuhan University, 2021): tightly coupled PPP/INS/vision navigation.</li>
+</ul>
+
+<h2>Teaching interests</h2>
+<ul class="list">
+<li><b>Existing courses:</b> state estimation and sensor fusion; satellite navigation (GNSS, GNSS/INS integration, LEO navigation); robotics and robot perception (SLAM, calibration, 3D scene representation); dynamic systems and control.</li>
+<li><b>New courses:</b> <i>Certifiable Optimization for Robotics</i> (convex relaxations, duality and certificates of optimality for pose estimation, calibration and SLAM) and <i>Building Robot Autonomy with AI</i> (a project course in which students build a navigation system with AI coding assistants and learn to verify it).</li>
+</ul>

@@ -1,26 +1,30 @@
 ---
-layout: archive
-title: "Open Source"
+layout: academic
+title: Resources
 permalink: /open-source/
-author_profile: true
-research_resources: true
 redirect_from:
   - /opensource/
+  - /resources/
+  - /resources.html
 ---
 
-<p>Code, interactive tools, and datasets from my research in navigation and certifiable state estimation. See <a href="https://github.com/Baoshan-Song">GitHub</a> for releases and updates.</p>
-<div class="project-list">
-{% for project in site.data.open_source %}
-  <article class="resource-card resource-card-body">
-    <p class="resource-meta">{{ project.type }}</p>
-    <h2>{{ project.name }}</h2>
-    <p>{{ project.description }}</p>
-    <div class="resource-links">
-      {% for link in project.links %}
-        {% assign first_char = link.url | slice: 0 %}
-        <a href="{% if first_char == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url }}{% endif %}">{{ link.label }}</a>
-      {% endfor %}
-    </div>
+<h1>Resources</h1>
+<h2>Software and datasets</h2>
+<div class="vids">
+  {% for project in site.data.open_source %}
+  <article class="vid resource-card">
+    <span class="ep">{{ project.type | escape }}</span>
+    <h3>{{ project.name | escape }}</h3>
+    <p>{{ project.description | escape }}</p>
+    <p class="links">
+      {% for link in project.links %}<a href="{{ link.url | escape }}">[{{ link.label | escape }}]</a> {% endfor %}
+    </p>
   </article>
-{% endfor %}
+  {% endfor %}
 </div>
+<h2 id="slides">Slides</h2>
+<ul class="list"><li><a href="/files/2026-song-icra-workshop-lidar-slam-slides.pdf">Decentralized LiDAR-SLAM with certifiably optimal pose graph optimization</a> &middot; ICRA workshop, 2026</li>
+<li><a href="/files/2025-polyu.pdf">Certifiable GNSS/local frame alignment using Doppler measurements</a> &middot; PolyU research talk, 2025</li>
+<li><a href="/files/2025-plans.pdf">Certifiably optimal LEO orbit determination from Doppler</a> &middot; IEEE/ION PLANS, 2025</li>
+<li><a href="/files/2024-enc.pdf">Tightly coupled low-cost GNSS-RTK/INS/odometer integration via FGO</a> &middot; European Navigation Conference, 2024</li></ul>
+<p>More code is on my <a href="https://github.com/Baoshan-Song">GitHub</a>.</p>

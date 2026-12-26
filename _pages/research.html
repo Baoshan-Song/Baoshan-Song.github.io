@@ -1,0 +1,27 @@
+---
+layout: academic
+title: Research
+permalink: /research/
+redirect_from:
+  - /research.html
+---
+
+<h1>Research</h1>
+<p>Learning-based autonomy improves with data, and for physical tasks the data that matter most are accurate <b>states</b>: poses, velocities and calibrations attached to raw sensor streams. On low-cost robots these labels come from pipelines that can fail silently. My research makes state estimation <b>certifiably optimal and robust</b>, so that robots can trust their own state data and use it to plan, act and learn.</p>
+<figure style="margin:26px 0;max-width:620px"><img src="/images/loop.svg" alt="Autonomy loop: state estimation, planning and control, robot" style="width:100%"><figcaption style="font-size:14px;color:#666">The autonomy loop. My doctoral work focuses on certifiable state estimation. Planning and control shape what the robot observes next.</figcaption></figure>
+<div class="proj" id="mower"><img src="/images/mower.svg" alt=""><div><h3>Low-cost localization for autonomous lawn-mowing robots</h3><p style="margin:0;color:#777;font-size:14px">2023&ndash;2026 &middot; Project leader</p><ul><li><b>Problem.</b> Low-cost ground robots must localize to centimeter level with consumer-grade GNSS, MEMS IMUs and wheel odometers, often near trees and buildings where GNSS signals are blocked, reflected or lost.</li>
+<li><b>Fusion.</b> Tightly coupled GNSS-RTK/INS/odometer integration by factor graph optimization (FGO), with GNSS outlier mitigation (ENC 2024).</li>
+<li><b>Outlier detection.</b> A two-stage GNSS outlier detector that reduces RTK 3D error by <b>96%</b> under continuous tracking and by up to <b>79%</b> after outages (IEEE TIM, under review).</li>
+<li><b>Online calibration.</b> IMU&ndash;odometer calibration from raw GNSS that reduces the maximum dead-reckoning error by <b>71%</b> (IEEE T-ITS 2026), with the open <i>FieldNav</i> dataset.</li>
+<li><b>Certifiable alignment.</b> GNSS/local-frame alignment from Doppler via Lagrangian duality, with a certificate of global optimality, in collaboration with Prof. Matthew Giamou (IEEE RA-L 2026, IROS 2026).</li></ul></div></div>
+<div class="proj" id="kf_fgo"><img src="/images/kf_fgo.svg" alt=""><div><h3>Theoretical links between factor graph optimization and Kalman filtering</h3><p style="margin:0;color:#777;font-size:14px">2024&ndash;2026 &middot; Project leader</p><ul><li><b>Problem.</b> FGO is widely reported to outperform Kalman filtering in navigation, but it was unclear whether the gain comes from the method itself or from implementation choices.</li>
+<li><b>Theory.</b> Proved the conditions under which sliding-window FGO degenerates into the iterated extended Kalman filter (<i>npj Wireless Technology</i> 2026).</li>
+<li><b>Analysis.</b> Showed that most of the reported gap comes from relinearization, window length and the treatment of past states, which Kalman filter variants can also adopt.</li>
+<li><b>Smoothing.</b> Equivalence and state discrepancy between RTS smoothing and one-step FGO, with PhD student Z. Zhan (NAVICON 2026).</li>
+<li><b>Toolbox.</b> The open-source KFV&ndash;FGO Comparison Toolbox with Google Colab demos, featured by <i>Inside GNSS</i>; its announcement received more than 53,000 views.</li></ul></div></div>
+<div class="proj" id="leo"><img src="/images/leo.svg" alt=""><div><h3>Certifiable LEO-satellite Doppler positioning</h3><p style="margin:0;color:#777;font-size:14px">2024&ndash;present &middot; Project leader</p><ul><li><b>Problem.</b> Doppler measurements from low-Earth-orbit satellites offer navigation where GNSS is weak or denied, but the problems are nonconvex and local solvers need a good initial guess.</li>
+<li><b>Orbit determination.</b> Certifiably optimal LEO orbit determination from Doppler measurements by semidefinite relaxation (IEEE/ION PLANS 2025).</li>
+<li><b>Positioning.</b> Initialization-free, cold-start LEO Doppler positioning by semidefinite relaxation (<i>Scientific Reports</i>, under review).</li></ul></div></div>
+<div class="proj" id="handeye"><img src="/images/handeye.svg" alt=""><div><h3>Targetless multi-camera hand&ndash;eye calibration</h3><p style="margin:0;color:#777;font-size:14px">2025&ndash;present &middot; Project leader, with McMaster University</p><ul><li><b>Problem.</b> Calibrating cameras on a robot usually needs targets and dedicated calibration motions, and local solvers can converge to wrong answers without warning.</li>
+<li><b>Method.</b> Targetless multi-camera hand&ndash;eye calibration from routine robot motion, the first to combine certifiable optimization with observability analysis.</li>
+<li><b>Results.</b> <b>73&ndash;78%</b> lower rotation error and <b>72%</b> lower translation error on EuRoC; on real robot data it certified the global optimum where 3 of 100 local-solver starts failed silently (arXiv:2612.06050).</li></ul></div></div>

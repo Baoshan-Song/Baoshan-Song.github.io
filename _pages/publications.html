@@ -1,25 +1,47 @@
 ---
-layout: archive
-title: "Publications"
+layout: academic
+title: Publications
 permalink: /publications/
-author_profile: true
-research_resources: true
+redirect_from:
+  - /publications.html
 ---
 
-<p>Journal articles, conference papers, and preprints. For citation information, visit <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
-<p class="resource-meta">Last updated: December 15, 2026. Preprints are listed separately from published work.</p>
-<nav class="resource-nav" aria-label="Publication categories">
-  <a href="#manuscripts">Journal Articles</a>
-  <a href="#conferences">Conference Papers</a>
-  <a href="#preprints">Preprints</a>
-</nav>
-{% assign publications = site.publications | sort: 'date' | reverse %}
-{% for category in site.publication_category %}
-  {% assign papers = publications | where: 'category', category[0] %}
-  {% if papers.size > 0 %}
-    <section id="{{ category[0] }}">
-      <h2>{{ category[1].title }}</h2>
-      {% for post in papers %}{% include publication-card.html %}{% endfor %}
-    </section>
-  {% endif %}
+<h1>Publications</h1>
+<p>See <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> for citation information. Select a title for a summary and citation.</p>
+{% assign papers = site.publications | sort: 'date' | reverse %}
+{% assign categories = 'manuscripts,preprints,conferences' | split: ',' %}
+{% for category in categories %}
+<section id="{{ category }}">
+  <h2>{% case category %}{% when 'manuscripts' %}Journal articles{% when 'preprints' %}Manuscripts under review{% when 'conferences' %}Conference and workshop papers{% endcase %}</h2>
+  <ol class="pubs">
+    {% assign group = papers | where: 'category', category %}
+    {% for post in group %}
+      {% assign first_author = post.authors | split: ',' | first %}
+      {% if category == 'preprints' %}
+        {% if post.under_review %}{% include publication-card.html %}{% endif %}
+      {% elsif first_author == 'Baoshan Song' %}
+        {% include publication-card.html %}
+      {% endif %}
+    {% endfor %}
+  </ol>
+</section>
 {% endfor %}
+<section id="other">
+  <h2>Other publications and patents</h2>
+  <ol class="pubs">
+    {% for post in papers %}
+      {% assign first_author = post.authors | split: ',' | first %}
+      {% unless first_author == 'Baoshan Song' or post.category == 'preprints' %}{% include publication-card.html %}{% endunless %}
+    {% endfor %}
+    <li><span class="me">Baoshan Song</span>, et al. &ldquo;<span class="t">An integrated positioning method based on ArduRover unmanned vehicle.</span>&rdquo; <i>Chinese Patent ZL202110539154.8</i>, 2021.</li>
+  </ol>
+</section>
+<section id="other-preprints">
+  <h2>Other preprints</h2>
+  <ol class="pubs">
+    {% assign preprints = papers | where: 'category', 'preprints' %}
+    {% for post in preprints %}
+      {% unless post.under_review %}{% include publication-card.html %}{% endunless %}
+    {% endfor %}
+  </ol>
+</section>

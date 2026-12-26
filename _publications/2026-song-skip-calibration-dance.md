@@ -2,6 +2,7 @@
 title: "Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion"
 collection: "publications"
 category: "preprints"
+under_review: true
 permalink: "/publication/2026-song-skip-calibration-dance"
 authors: "Baoshan Song, Yuxuan Zhou, Kiran Singh, Li-Ta Hsu, Matthew Giamou"
 date: "2026-12-03"

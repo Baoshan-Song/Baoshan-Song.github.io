@@ -1,7 +1,9 @@
 ---
 title: "Initialization-Free LEO Doppler Positioning via Semidefinite Relaxation: A Cold-Start Approach"
 collection: publications
+researchsquareurl: "https://www.researchsquare.com/article/rs-11417357/v1"
 category: "preprints"
+under_review: true
 permalink: /publication/2025-song-certifiably-optimal-doppler
 excerpt: "Semidefinite relaxation provides a cold-start estimate for LEO Doppler positioning without prior receiver-location knowledge."
 date: "2026-10-21"

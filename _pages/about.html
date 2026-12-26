@@ -1,0 +1,61 @@
+---
+layout: academic
+title: Baoshan Song
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<h1 class="sr-only">Baoshan Song</h1>
+<div class="lead home-intro">
+<img src="/images/portrait.jpg" alt="Baoshan Song">
+<div>
+<p>I am a <b>PhD candidate</b> in the <a href="https://www.polyu.edu.hk/aae/ipn-lab/us/index.html">Intelligent Positioning and Navigation Laboratory (IPNL)</a>, Department of Aeronautical and Aviation Engineering, <b>The Hong Kong Polytechnic University</b>, advised by Prof. Li-Ta Hsu and Prof. Weisong Wen. In 2025 I was a visiting researcher in the <a href="https://arcolab.mcmaster.ca/">ARCO Lab</a> at <b>McMaster University</b>, hosted by Prof. Matthew Giamou. I received my BSc and MSc from Wuhan University, advised by Prof. Xingxing Li.</p>
+<p>My research aims to build <b>trustworthy data engines for physical AI</b>: systems that let low-cost robots collect, label and certify their own state data, so that learning-based autonomy can keep improving without losing trust. My work combines <b>rigorous theory</b> (certifiable optimization and observability analysis) with <b>practical implementations</b> (robust multi-sensor fusion, online calibration, and open-source tools for GNSS/INS/odometer, LiDAR and camera platforms).</p>
+</div>
+</div>
+<p>Certified state estimates make autonomy more <b>reliable</b> in safety-critical applications (autonomous vehicles, aerial and space robots), and more <b>scalable</b> in low-cost robotics (lawn-mowing and delivery robots, consumer devices), where expert tuning and expensive ground truth are not available.</p>
+
+<div class="note" id="job-market">
+<p><b>I am on the 2026&ndash;27 academic job market.</b> I am interested in faculty and postdoctoral positions in robotics, navigation and aerospace engineering.</p>
+<div class="btns">
+<a class="btn" href="/files/CV_Baoshan_Song.pdf"><i class="fa-solid fa-file-lines"></i>CV</a>
+<a class="btn" href="/files/Research_Summary.pdf"><i class="fa-solid fa-flask"></i>Research summary</a>
+<a class="btn" href="/files/Teaching_Statement.pdf"><i class="fa-solid fa-chalkboard-user"></i>Teaching statement</a>
+<a class="btn" href="https://scholar.google.com/citations?user=Uqn8268AAAAJ&amp;hl=en"><i class="fa-brands fa-google-scholar"></i>Google Scholar</a>
+</div>
+</div>
+
+<h2>Research highlights</h2>
+<div class="cards"><div class="card"><a href="/research/#handeye"><img src="/images/handeye.svg" alt="Certifiable calibration"></a><h3>Certifiable calibration</h3><span class="big">73&ndash;78%</span><p>lower rotation error on EuRoC for targetless multi-camera hand&ndash;eye calibration from routine robot motion, with a certificate of global optimality.</p></div>
+<div class="card"><a href="/research/#mower"><img src="/images/mower.svg" alt="Robust low-cost navigation"></a><h3>Robust low-cost navigation</h3><span class="big">96%</span><p>lower 3D RTK error under continuous tracking with two-stage GNSS outlier detection for GNSS-RTK/INS/odometer fusion on low-cost ground robots.</p></div>
+<div class="card"><a href="/research/#kf_fgo"><img src="/images/kf_fgo.svg" alt="Estimation theory"></a><h3>Estimation theory</h3><span class="big">FGO &rarr; IEKF</span><p>proof of when sliding-window factor graph optimization degenerates into the iterated extended Kalman filter.</p></div>
+<div class="card"><a href="/research/#leo"><img src="/images/leo.svg" alt="LEO-satellite navigation"></a><h3>LEO-satellite navigation</h3><span class="big">Cold start</span><p>Doppler positioning and orbit determination from LEO satellites by semidefinite relaxation, with no initial guess.</p></div></div>
+<p style="margin-top:16px"><a href="/research/">More about my research &rarr;</a></p>
+
+<h2 id="videos">Videos &amp; tutorials</h2>
+{% assign tutorials = site.data.videos | where: "category", "tutorials" %}
+{% assign latest = tutorials | first %}
+<p><a href="/videos/#tutorials">5 Minutes in Robotics and Navigation</a> &middot; {{ tutorials.size }} episodes</p>
+<p><b>Latest episode</b> &middot; <a href="/videos/#video-{{ latest.id }}">{{ latest.title | escape }}</a> ({{ latest.duration }})</p>
+<p class="links"><a href="/videos/#talks">Research talks</a> <a href="/videos/#demos">Demos and tools</a></p>
+<h2 id="news">News</h2>
+<ul class="news"><li><b>Dec 7, 2026</b><span>The <i>IROS 2026</i> presentation of our <i>IEEE RA-L</i> paper on certifiable alignment of GNSS and local frames is online. <a href="https://www.youtube.com/watch?v=mDQLUq6VvzA">[Video]</a> <a href="https://doi.org/10.1109/LRA.2026.3693943">[Paper]</a></span></li>
+<li><b>Oct 2026</b><span>Invited talk at the <i>IEEE CSS TCSP Rising Star Symposium</i> on certifiable metric state estimation. <a href="https://www.youtube.com/watch?v=fVrW5whgSvk">[Video]</a></span></li>
+<li><b>Jun 17, 2026</b><span>Paper accepted at <i>IEEE T-ITS</i>: online IMU&ndash;odometer calibration using GNSS measurements. <a href="https://doi.org/10.1109/TITS.2026.3706684">[Paper]</a></span></li>
+<li><b>Jun 5, 2026</b><span>Spotlight talk at the <i>ICRA Robot Meets Ranging Workshop</i>, Vienna, on decentralized LiDAR-SLAM with certifiably optimal pose graph optimization. <a href="/files/2026-song-icra-workshop-lidar-slam-slides.pdf">[Slides]</a></span></li>
+<li><b>Jun 1, 2026</b><span>Paper accepted at <i>npj Wireless Technology</i> (Nature Portfolio): degeneration of sliding-window FGO into iterated extended Kalman filtering. <a href="https://www.nature.com/articles/s44459-026-00069-4">[Paper]</a></span></li>
+<li><b>Apr 29, 2026</b><span>Paper accepted at <i>IEEE RA-L</i>: certifiable alignment of GNSS and local frames via Lagrangian duality. <a href="https://ieeexplore.ieee.org/abstract/document/11520682/">[Paper]</a></span></li>
+<li><b>Jan 1, 2026</b><span>Finished my visit to the ARCO Lab at McMaster University. Many thanks to Prof. Matthew Giamou for his hosting and mentorship.</span></li>
+<li><b>Nov 10, 2025</b><span>Seminar talk at the McMaster University CAS department. <a href="https://www.youtube.com/watch?v=YbkHmWe-0d0">[Video]</a></span></li></ul>
+
+<h2>Awards and service</h2>
+<ul class="list">
+<li>Hong Kong PolyU Research Postgraduate Scholarship (2023)</li>
+<li>Wuhan University Outstanding Undergraduate Graduate (2020)</li>
+<li>Wuhan University Research-Track Postgraduate Recommendation, ranked 1 of 20 (2019)</li>
+<li>First Prize, Wuhan University Surveying Competition (2019)</li>
+<li>Member, IEEE RAS Technical Committee on Optimization for Robotics</li>
+<li>Reviewer for <i>RA-L, NAVIGATION, T-ITS, T-AES, T-VT, T-IE</i>, and for RSS, ITSC, IV and NAVICON</li>
+</ul>

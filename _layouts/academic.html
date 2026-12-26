@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless page.url == '/' %}{{ page.title | escape }} | {% endunless %}{{ site.name }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/images/portrait.jpg' | absolute_url }}">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/homepage.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<aside class="side" id="side">
+  <div class="who">
+    <a href="/" aria-label="Baoshan Song home"><img src="/images/profile.jpg" width="150" height="150" alt=""></a>
+    <div>
+      <p class="name">{{ site.name }}</p>
+      <p class="role">PhD Candidate, Department of Aeronautical and Aviation Engineering, The Hong Kong Polytechnic University</p>
+    </div>
+  </div>
+  <button type="button" class="menu" id="menu" aria-label="Open menu" aria-controls="navigation" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  <a class="market" href="/#job-market"><i class="fa-solid fa-circle" aria-hidden="true"></i>On the 2026&ndash;27 academic job market</a>
+  <nav aria-label="Main" id="navigation">
+    <ul class="nav">
+    {% for item in site.data.navigation.main %}
+      <li><a href="{{ item.url }}"{% if page.url == item.url %} class="on" aria-current="page"{% elsif page.collection == 'publications' and item.url == '/publications/' %} class="on"{% endif %}><i class="fa-solid fa-{{ item.icon }}" aria-hidden="true"></i>{{ item.title }}</a></li>
+    {% endfor %}
+    </ul>
+  </nav>
+  <div class="social">
+    <a href="{{ site.author.googlescholar | escape }}" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>
+    <a href="https://github.com/{{ site.author.github }}" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://www.youtube.com/@{{ site.author.youtube }}" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+    <a href="mailto:{{ site.author.email }}" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+  </div>
+</aside>
+<main class="main" id="content">
+  {{ content }}
+  <footer class="foot">&copy; {{ site.time | date: "%Y" }} {{ site.name }}</footer>
+</main>
+<script>
+  const side = document.getElementById('side');
+  const button = document.getElementById('menu');
+  function toggleMenu(open) {
+    side.classList.toggle('open', open);
+    button.setAttribute('aria-expanded', String(open));
+    button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  button.addEventListener('click', () => toggleMenu(!side.classList.contains('open')));
+  side.addEventListener('click', event => {
+    if (event.target.closest('a')) toggleMenu(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && side.classList.contains('open')) {
+      toggleMenu(false);
+      button.focus();
+    }
+  });
+</script>
+</body>
+</html>
