@@ -1,15 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" font-family="Lato,Arial,sans-serif">
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
-<rect x="20" y="20" width="200" height="86" rx="6" fill="#e4eef8" stroke="#1f6fb2" stroke-width="2"/>
-<text x="120" y="56" text-anchor="middle" font-size="17" font-weight="700" fill="#1f6fb2">State estimation</text>
-<text x="120" y="80" text-anchor="middle" font-size="13" fill="#333">Certifiably optimal, robust</text>
-<rect x="300" y="20" width="200" height="86" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
-<text x="400" y="56" text-anchor="middle" font-size="17" font-weight="700" fill="#333">Planning &amp; control</text>
-<text x="400" y="80" text-anchor="middle" font-size="13" fill="#333">Observability-aware, active</text>
-<rect x="20" y="170" width="480" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
-<text x="260" y="206" text-anchor="middle" font-size="17" font-weight="700" fill="#333">Robot  <tspan font-weight="400" font-size="13">ground robots, vehicles, satellites</tspan></text>
-<g stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"><line x1="222" y1="63" x2="296" y2="63"/><line x1="400" y1="108" x2="400" y2="166"/><line x1="120" y1="168" x2="120" y2="110"/></g>
-<text x="259" y="46" text-anchor="middle" font-size="12" fill="#666">certified</text><text x="259" y="88" text-anchor="middle" font-size="12" fill="#666">states</text>
-<text x="408" y="142" font-size="12" fill="#666">motion</text>
-<text x="128" y="142" font-size="12" fill="#666">sensor data</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 304" role="img" aria-labelledby="title description" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#25374a">
+  <title id="title">Trustworthy state data for physical AI</title>
+  <desc id="description">Collect raw data, certify state labels and learn from them. Model uncertainty guides what to collect next. The shaded Certify stage builds on my PhD work.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10 2.5 5Z" fill="#226fc2"/>
+    </marker>
+  </defs>
+
+  <!-- Figure 1 of the research statement. Only the certification stage is shaded. -->
+  <g stroke="#226fc2" stroke-width="1.7" fill="white">
+    <rect x="2" y="2" width="226" height="140" rx="7"/>
+    <rect x="332" y="2" width="226" height="140" rx="7" fill="#e7f1fc"/>
+    <rect x="2" y="212" width="556" height="90" rx="7"/>
+  </g>
+  <g fill="#164e86" font-size="21" font-weight="700">
+    <text x="115" y="32">Collect</text>
+    <text x="445" y="32">Certify</text>
+    <text x="280" y="241">Learn</text>
+  </g>
+  <g font-size="16">
+    <text x="115" y="57">
+      <tspan x="115">Low-cost robots,</tspan>
+      <tspan x="115" dy="20">vehicles and phones,</tspan>
+      <tspan x="115" dy="20">guided by observability</tspan>
+    </text>
+    <text x="445" y="57">
+      <tspan x="445">Fusion, calibration,</tspan>
+      <tspan x="445" dy="20">outlier detection</tspan>
+      <tspan x="445" dy="20">and certifiers</tspan>
+    </text>
+    <text x="280" y="265">Learned estimators on phones, cars and legged robots</text>
+  </g>
+  <g font-size="14" font-weight="700" fill="#1c5c9f">
+    <text x="115" y="124">Thrust 1</text>
+    <text x="445" y="124">PhD · Thrust 2</text>
+    <text x="280" y="288">Thrust 2</text>
+  </g>
+  <g fill="none" stroke="#226fc2" stroke-width="1.9" marker-end="url(#arrow)">
+    <path d="M229 72H330"/>
+    <path d="M445 143V210"/>
+    <path d="M115 211V144"/>
+  </g>
+  <g font-size="14.5" fill="#405266">
+    <text x="280" y="61">Raw data</text>
+    <text x="431" y="182" text-anchor="end">Certified labels</text>
+    <text x="129" y="182" text-anchor="start">What to collect next</text>
+  </g>
 </svg>

@@ -1,14 +1,36 @@
 ---
 layout: academic
 title: Research
+excerpt: "Trustworthy state data for physical AI. My research connects observability-guided data collection, certifiable state estimation and learning."
 permalink: /research/
 redirect_from:
   - /research.html
 ---
 
-<h1>Research</h1>
-<p>Learning-based autonomy improves with data, and for physical tasks the data that matter most are accurate <b>states</b>: poses, velocities and calibrations attached to raw sensor streams. On low-cost robots these labels come from pipelines that can fail silently. My research makes state estimation <b>certifiably optimal and robust</b>, so that robots can trust their own state data and use it to plan, act and learn.</p>
-<figure style="margin:26px 0;max-width:620px"><img src="/images/loop.svg" alt="Autonomy loop: state estimation, planning and control, robot" style="width:100%"><figcaption style="font-size:14px;color:#666">The autonomy loop. My doctoral work focuses on certifiable state estimation. Planning and control shape what the robot observes next.</figcaption></figure>
+<header class="research-title">
+  <h1>Research</h1>
+  <a href="/files/Research_Statement.pdf"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Research Statement (PDF)</a>
+</header>
+<p>My goal is to build <strong>trustworthy data engines for physical AI</strong>. A robot can record thousands of measurements and still lack enough information to determine its pose. Which estimates can it trust as training labels, and what should it measure next?</p>
+
+<div class="research-vision">
+  <figure>
+    <picture>
+      <source media="(max-width: 509px)" srcset="/images/loop-compact.svg" width="336" height="356">
+      <img src="/images/loop.svg" width="560" height="304" alt="Collect sends raw sensor data to Certify. Certify supplies certified state labels to Learn. Model uncertainty guides what to collect next.">
+    </picture>
+    <figcaption><strong>The data engine loop.</strong> During my PhD, I developed the certification stage (shaded) for low-cost GNSS, inertial and wheel odometer data.</figcaption>
+  </figure>
+  <section class="research-directions" aria-labelledby="directions">
+    <h2 id="directions">Future research</h2>
+    <h3>Thrust 1 &middot; Active and distributed data collection</h3>
+    <p>I will use observability analysis to help robots choose motions that reveal what they cannot yet estimate. Across a fleet, the same analysis can guide which robot should collect each measurement.</p>
+    <h3>Thrust 2 &middot; End-to-end certification and learning</h3>
+    <p>I will extend certification to full trajectories, then use certified poses, velocities and calibrations to train state estimators and evaluate synthetic sensor data. Model uncertainty will guide what robots collect next.</p>
+  </section>
+</div>
+
+<h2>Research projects</h2>
 <div class="proj" id="mower"><img src="/images/mower.svg" alt=""><div><h3>Low-cost localization for autonomous lawn-mowing robots</h3><p style="margin:0;color:#777;font-size:14px">2023&ndash;2026 &middot; Project leader</p><ul><li><b>Problem.</b> Low-cost ground robots must localize to centimeter level with consumer-grade GNSS, MEMS IMUs and wheel odometers, often near trees and buildings where GNSS signals are blocked, reflected or lost.</li>
 <li><b>Fusion.</b> Tightly coupled GNSS-RTK/INS/odometer integration by factor graph optimization (FGO), with GNSS outlier mitigation (ENC 2024).</li>
 <li><b>Outlier detection.</b> A two-stage GNSS outlier detector that reduces RTK 3D error by <b>96%</b> under continuous tracking and by up to <b>79%</b> after outages (IEEE TIM, under review).</li>

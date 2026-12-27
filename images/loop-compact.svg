@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 356" role="img" aria-labelledby="title description" font-family="Lato, Arial, sans-serif" text-anchor="middle" fill="#25374a">
+  <title id="title">Trustworthy state data for physical AI</title>
+  <desc id="description">Raw data flow from Collect to Certify. Certified labels flow to Learn. Uncertainty guides what to collect next. The shaded region shows my PhD work.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10 2.5 5Z" fill="#226fc2"/>
+    </marker>
+  </defs>
+  <g stroke="#226fc2" stroke-width="1.5" fill="white">
+    <rect x="2" y="2" width="137" height="170" rx="6"/>
+    <rect x="197" y="2" width="137" height="170" rx="6" fill="#e7f1fc"/>
+    <rect x="2" y="238" width="332" height="116" rx="6"/>
+  </g>
+  <g fill="#164e86" font-size="18" font-weight="700">
+    <text x="70.5" y="29">Collect</text>
+    <text x="265.5" y="29">Certify</text>
+    <text x="168" y="266">Learn</text>
+  </g>
+  <g font-size="14">
+    <text x="70.5" y="54">
+      <tspan x="70.5">Low-cost robots,</tspan>
+      <tspan x="70.5" dy="18">vehicles and</tspan>
+      <tspan x="70.5" dy="18">phones, guided</tspan>
+      <tspan x="70.5" dy="18">by observability</tspan>
+    </text>
+    <text x="265.5" y="54">
+      <tspan x="265.5">Fusion,</tspan>
+      <tspan x="265.5" dy="18">calibration,</tspan>
+      <tspan x="265.5" dy="18">outlier detection</tspan>
+      <tspan x="265.5" dy="18">and certifiers</tspan>
+    </text>
+    <text x="168" y="291">
+      <tspan x="168">Learned estimators on phones,</tspan>
+      <tspan x="168" dy="18">cars and legged robots</tspan>
+    </text>
+  </g>
+  <g font-size="13" font-weight="700" fill="#1c5c9f">
+    <text x="70.5" y="149">Thrust 1</text>
+    <text x="265.5" y="149">PhD · Thrust 2</text>
+    <text x="168" y="337">Thrust 2</text>
+  </g>
+  <g fill="none" stroke="#226fc2" stroke-width="1.7" marker-end="url(#arrow)">
+    <path d="M140 87H195"/>
+    <path d="M265.5 173V236"/>
+    <path d="M70.5 237V174"/>
+  </g>
+  <g font-size="13" fill="#405266">
+    <text x="168" y="59">Raw<tspan x="168" dy="16">data</tspan></text>
+    <text x="255" y="201" text-anchor="end">Certified<tspan x="255" dy="16">labels</tspan></text>
+    <text x="81" y="201" text-anchor="start">What to<tspan x="81" dy="16">collect next</tspan></text>
+  </g>
+</svg>
