@@ -17,6 +17,9 @@ h3{font-size:17px;margin:0 0 6px}
 .who img{width:150px;height:150px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 16px}
 .who .name{font-size:27px;font-weight:300;color:#fff;margin:0;line-height:1.2}
 .who .role{font-size:14.5px;color:var(--muted);margin:8px 0 0;line-height:1.4}
+.role span{display:block;text-wrap:balance}
+.role span+span{margin-top:4px}
+.role span:first-child{color:var(--sideink);font-weight:700}
 .market{display:block;margin:16px 22px 0;padding:8px 10px;border:1px solid #5a5d61;border-radius:4px;font-size:13px;color:#fff;text-align:center;font-weight:700}
 .market:hover{background:#3e4044;text-decoration:none}
 .market i{color:var(--accent);margin-right:6px}
@@ -127,22 +130,33 @@ h3{font-size:17px;margin:0 0 6px}
 .pubs li::before,.vid .ep,.foot{color:#666}
 .paper{max-width:850px}
 .paper h1{margin-top:24px}
-.video-preview{display:flex;gap:8px;align-items:center;line-height:1.45;margin-bottom:10px}
-.video-preview i{color:#d71920;font-size:21px}
-.video-player{display:block;width:100%;aspect-ratio:16/9;border:none;margin-bottom:12px}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px}
+.video-card{padding:0}
+.video-body{padding:14px 16px 16px}
+.video-body .ep{display:block;line-height:1.4;margin-bottom:6px}
+.video-preview,.video-player{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:3px 3px 0 0;background:#1b1b1b}
+.video-preview{position:relative;overflow:hidden;color:white}
+.video-preview img{display:block;width:100%;height:100%;object-fit:cover}
+.video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:54px;height:36px;border-radius:9px;background:rgba(0,0,0,.76)}
+.video-play::before{content:"";border:8px solid transparent;border-left:14px solid white;border-right:0;margin-left:3px}
+/* Use the current series numbering over the original artwork's episode label. */
+.video-episode{left:0;top:auto;bottom:0;transform:none;width:46%;height:max(26px,12%);border-radius:0 5px 0 0;background:#182430;display:flex;justify-content:center;gap:9px;font-size:13px}
+.video-episode::before{margin:0;border-width:5px 0 5px 9px}
+.video-preview:is(:hover,:focus-visible) .video-play{background:#d71920}
+.video-duration{position:absolute;bottom:8px;right:8px;border-radius:3px;background:rgba(0,0,0,.85);padding:2px 6px;font-size:13px;line-height:1.35;font-variant-numeric:tabular-nums}
 .video-card:target{border-color:var(--link)}
 .vid .links:not(:empty){margin-top:6px}
 .vid .links:not(:has(a)),.resource-links:not(:has(a)){display:none}
 .vids{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
 
-@media(min-width:901px) and (max-height:860px){
+@media(min-width:901px) and (max-height:900px){
  .who{padding:20px 20px 16px}
  .who img{width:114px;height:114px;margin-bottom:12px}
  .nav{margin-top:14px}
  .nav a{padding:10px 26px}
  .social{padding:15px}
 }
-@media(min-width:901px) and (max-height:730px){
+@media(min-width:901px) and (max-height:780px){
  .who{padding:14px 16px 12px}
  .who img{width:88px;height:88px;margin-bottom:8px}
  .who .name{font-size:24px}
@@ -160,6 +174,7 @@ h3{font-size:17px;margin:0 0 6px}
  html{scroll-padding-top:20px}
  .who{padding-right:70px}
  .who .role{font-size:14px}
+ .role span+span{margin-top:2px}
  .menu{top:16px}
  .social{padding:0 12px 10px;gap:22px}
  .lead img{justify-self:center}

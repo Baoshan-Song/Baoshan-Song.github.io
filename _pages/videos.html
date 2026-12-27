@@ -19,7 +19,7 @@ redirect_from:
 {% for category in categories %}
 <section id="{{ category }}" aria-labelledby="heading-{{ category }}">
   <h2 id="heading-{{ category }}">{% case category %}{% when 'tutorials' %}5 Minutes in Robotics and Navigation{% when 'talks' %}Talks{% when 'demos' %}Demos{% endcase %}</h2>
-  <div class="vids">
+  <div class="video-grid">
     {% assign videos = site.data.videos | where: "category", category %}
     {% for video in videos %}{% include video-card.html video=video %}{% endfor %}
   </div>

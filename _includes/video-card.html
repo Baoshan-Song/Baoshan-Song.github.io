@@ -1,14 +1,23 @@
 {% assign video = include.video %}
+{% if video.category == 'tutorials' %}{% assign episode = video.context | split: ' · ' | last %}{% endif %}
 <article class="vid video-card" id="video-{{ video.id }}">
-  <a class="video-preview" href="https://www.youtube.com/watch?v={{ video.id }}" data-video-id="{{ video.id }}" data-video-title="{{ video.title | escape }}" aria-label="Play {{ video.title | escape }}">
-    <i class="fa-brands fa-youtube" aria-hidden="true"></i>
-    <span class="ep">{% if video.category == 'tutorials' %}{{ video.context | split: ' · ' | last }}{% elsif video.context %}{{ video.context | escape }}{% else %}Play video{% endif %} &middot; {{ video.duration }}</span>
+  <a class="video-preview" href="https://www.youtube.com/watch?v={{ video.id }}" data-video-id="{{ video.id }}" data-video-title="{{ video.title | escape }}" aria-label="Play {% if video.category == 'tutorials' %}{{ episode | escape }}, {% endif %}{{ video.title | escape }} ({{ video.duration }})">
+    <img src="https://i.ytimg.com/vi/{{ video.id }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+    {% if video.category == 'tutorials' %}
+    <span class="video-play video-episode" aria-hidden="true">{{ episode | escape }}</span>
+    {% else %}
+    <span class="video-play" aria-hidden="true"></span>
+    {% endif %}
+    <span class="video-duration">{{ video.duration }}</span>
   </a>
-  <h3><a href="https://www.youtube.com/watch?v={{ video.id }}">{{ video.title | escape }}</a></h3>
-  <p>{{ video.description | escape }}</p>
-  <div class="links">
-    {% if video.code %}<a href="{{ video.code | escape }}">[Code]</a>{% endif %}
-    {% if video.colab %}<a href="{{ video.colab | escape }}">[Colab]</a>{% endif %}
-    {% if video.paper %}<a href="{{ video.paper | escape }}">[Paper]</a>{% endif %}
+  <div class="video-body">
+    {% if video.category != 'tutorials' and video.context %}<span class="ep">{{ video.context | escape }}</span>{% endif %}
+    <h3><a href="https://www.youtube.com/watch?v={{ video.id }}">{{ video.title | escape }}</a></h3>
+    <p>{{ video.description | escape }}</p>
+    <div class="links">
+      {% if video.code %}<a href="{{ video.code | escape }}">[Code]</a>{% endif %}
+      {% if video.colab %}<a href="{{ video.colab | escape }}">[Colab]</a>{% endif %}
+      {% if video.paper %}<a href="{{ video.paper | escape }}">[Paper]</a>{% endif %}
+    </div>
   </div>
 </article>
